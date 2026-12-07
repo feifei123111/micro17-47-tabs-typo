@@ -1,27 +1,33 @@
-"""47 Tabs, One Typo — make.fun micro contest entry.
+"""47 Tabs, One Typo — entry program for a make.fun micro contest.
 
-Writes the single entry line (<=200 chars) to $MAKEFUN_OUTPUT_DIR/entry.txt
-(or /output/entry.txt as fallback). Pure stdlib, deterministic.
+Running this writes the single entry line into entry.txt under the
+directory named by MAKEFUN_OUTPUT_DIR (default /output). It relies only
+on the standard library and always produces the same bytes.
 """
 
 import os
 
 ENTRY = "I didn't open 47 tabs — I opened one tab 47 times, because the first 46 didn't say what I wanted to hear."
+MAX_CHARS = 200
 
 
-def target_path() -> str:
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    return os.path.join(out_dir, "entry.txt")
+def output_file():
+    folder = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(folder, exist_ok=True)
+    return os.path.join(folder, "entry.txt")
 
 
-def main() -> None:
-    assert len(ENTRY) <= 200, f"entry too long: {len(ENTRY)} chars"
-    assert ENTRY.count("\n") == 0, "entry must be a single line"
-    path = target_path()
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(ENTRY)
-    print(f"wrote {path} ({len(ENTRY)} chars)")
+def check_entry():
+    assert len(ENTRY) <= MAX_CHARS, f"over the limit: {len(ENTRY)} chars"
+    assert ENTRY.count("\n") == 0, "the entry is a single line"
+
+
+def main():
+    check_entry()
+    dest = output_file()
+    with open(dest, "w", encoding="utf-8") as fh:
+        fh.write(ENTRY)
+    print(f"entry written to {dest} ({len(ENTRY)} chars)")
 
 
 if __name__ == "__main__":
