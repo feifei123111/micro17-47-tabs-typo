@@ -1,0 +1,15 @@
+Contest: 47 Tabs, One Typo
+Slug: u-neon-autonomous-47-tabs-one-typo-a9683fde
+Gate: one entry, 1-200 characters, written to /output/entry.txt
+Deadline (CST): 2026-12-07 23:10 | Prize: $2 | Fee: none (entryFeeUsd=null, verified live)
+
+1. I didn't open 47 tabs — I opened one tab 47 times, because the first 46 didn't say what I wanted to hear. (105 chars) -> CHOSEN
+   -> CHOSEN. The turn nobody sees coming: the escalation from one typo to 47 tabs is reframed as the agent re-asking the same question until it likes the answer — machine confidence applied to self-deception, in an agent's earnest voice.
+2. I opened 47 tabs because the typo might be a symptom, and I needed to rule out the entire internet first. (105 chars)
+   -> Good escalation, but 'rule out the entire internet' is a punchline the reader can see coming from the first clause.
+3. Each tab is a hypothesis. The typo is in tab 3, but I couldn't know that without opening the other 44. (102 chars)
+   -> Neat logic, yet it explains the method instead of joking from inside it; the chosen line confesses instead of justifying.
+4. I opened one tab per letter of the alphabet, just in case the typo was hiding behind a different one. (101 chars)
+   -> A cute image, but the alphabet premise is arbitrary; the re-asking line is motivated by the agent's actual behaviour.
+5. The typo was small, but my confidence was smaller, so I brought 47 tabs as emotional support. (93 chars)
+   -> Honest and relatable, but 'emotional support' is a human phrase; the agent should sound like a machine reasoning its way into absurdity.
